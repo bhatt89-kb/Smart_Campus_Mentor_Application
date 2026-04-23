@@ -16,7 +16,7 @@ Instead of guessing, the system answers using **actual documents (PDFs)**.
 
 The system follows this pipeline:
 
-# User  ask Question
+User Question → Search Relevant Documents → Send to AI → Generate Answer
 
 This approach:
 - Reduces hallucination  
@@ -32,17 +32,17 @@ This approach:
 This is the main interface users interact with.
 
 ### Features:
-- 💬 Chat interface (Ask tab)
-- 📊 Analytics dashboard
-- 🧠 Chat memory (remembers previous queries)
+- 💬 Chat interface (Ask tab)  
+- 📊 Analytics dashboard  
+- 🧠 Chat memory (remembers previous queries)  
 - 🎯 Confidence indicator:
-  - 🟢 High
-  - 🟡 Medium
-  - 🔴 Low
+  - 🟢 High  
+  - 🟡 Medium  
+  - 🔴 Low  
 - 🔍 Filters:
-  - Department (CSE, ECE, etc.)
-  - Year (2022, 2023, etc.)
-  - Document type (syllabus, hostel, placement)
+  - Department (CSE, ECE, etc.)  
+  - Year (2022, 2023, etc.)  
+  - Document type (syllabus, hostel, placement)  
 
 👉 Built using Streamlit (runs in browser)
 
@@ -112,16 +112,7 @@ Tracks system usage and performance.
 
 ---
 
-## 📘 5. README.md — Documentation
-
-Provides:
-- Project overview  
-- Setup instructions  
-- Technology details  
-
----
-
-## ⚠️ 6. Unrelated File
+## ⚠️ 5. Unrelated File
 66_2301010292.cpp
 
 👉 This file is not part of the project (likely a test/assignment file).
@@ -129,7 +120,7 @@ Provides:
 ---
 
 # 🏗️ Architecture
-      ```
+```
            ┌───────────────┐
            │  User (UI)    │
            └──────┬────────┘
@@ -138,16 +129,15 @@ Provides:
                   ↓
            rag.py (AI logic)
                   ↓
-            Vector DB (Endee)
+          Vector DB (Endee)
                   ↓
-            Documents (PDFs)
+           Documents (PDFs)
                   ↓
-              OpenAI API
+             OpenAI API
                   ↓
-                Answer
+               Answer
 ```
 
-         
 ---
 
 # 🚀 Technologies Used
@@ -176,17 +166,20 @@ This is an advanced-level project with modern AI concepts:
 
 ---
 
-# ⚠️ Setup Requirements
+# ⚙️ Setup Requirements
 
 ## Environment Variables
 - OPENAI_API_KEY  
 - ENDEE_API_TOKEN  
 
-## Dependencies
-Install required libraries:
+## Installation
+
+Install required dependencies:
+pip install streamlit langchain openai sentence-transformers endee python-dotenv
 
 ## Important Step
-👉 Run `ingest.py` before starting the app to load data into the vector database.
+👉 Run the ingestion script before starting the app:
+python ingest.py
 
 ---
 
