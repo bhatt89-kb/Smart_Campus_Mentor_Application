@@ -129,21 +129,14 @@ Provides:
 ---
 
 # 🏗️ Architecture
-       ┌───────────────┐
-       │  User (UI)    │
-       └──────┬────────┘
-              ↓
-       app.py (Streamlit)
-              ↓
-       rag.py (AI logic)
-              ↓
-  Vector DB (Endee)
-              ↓
-    Documents (PDFs)
-              ↓
-       OpenAI API
-              ↓
-         Answer
+       ```mermaid
+graph TD
+    A[User UI] --> B[app.py Streamlit]
+    B --> C[rag.py AI Logic]
+    C --> D[Vector DB Endee]
+    D --> E[Documents PDFs]
+    C --> F[OpenAI API]
+    F --> G[Answer]
 
          
 ---
