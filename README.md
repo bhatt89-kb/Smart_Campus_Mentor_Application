@@ -138,13 +138,13 @@ Provides:
                   ↓
            rag.py (AI logic)
                   ↓
-      Vector DB (Endee)
+            Vector DB (Endee)
                   ↓
-        Documents (PDFs)
+            Documents (PDFs)
                   ↓
-           OpenAI API
+              OpenAI API
                   ↓
-             Answer
+                Answer
 ```
 
          
